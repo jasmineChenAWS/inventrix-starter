@@ -1,0 +1,16 @@
+{
+  "name": "inventrix",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter api dev & pnpm --filter frontend dev",
+    "build": "pnpm --filter api build && pnpm --filter frontend build",
+    "start": "pnpm --filter api start",
+    "infra:synth": "pnpm --filter infra synth",
+    "infra:deploy": "pnpm --filter infra deploy",
+    "infra:diff": "pnpm --filter infra diff"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
+}
