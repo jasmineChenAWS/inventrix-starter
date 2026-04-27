@@ -4,12 +4,12 @@
  * Admin-only endpoints. All errors forwarded to global handler.
  */
 
-import { Router } from 'express';
+/*jasmine test import { Router } from 'express';
 import db from '../db.js';
 import { authenticate, requireAdmin, AuthRequest } from '../middleware/auth.js';
 
 const router = Router();
-
+*/
 router.get('/dashboard', authenticate, requireAdmin, (_req: AuthRequest, res, next) => {
   try {
     const totalRevenue = db
